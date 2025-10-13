@@ -54,9 +54,10 @@ My long-term goal is to become a **skilled AI Engineer** and contribute to impac
 ---
 
 ## 📊 Stats & GitHub Activity
-![Farham Ahmad's GitHub stats](https://github-readme-stats.vercel.app/api?username=farhamahmad&show_icons=true&theme=radical)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=farhamahmad&layout=compact&theme=radical)
+![Farham Ahmad's GitHub stats](https://github-readme-stats.vercel.app/api?username=Farham77&show_icons=true&theme=radical)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Farham77&layout=compact&theme=radical)
 
 ---
 
