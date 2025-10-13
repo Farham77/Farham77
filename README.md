@@ -83,8 +83,8 @@ My long-term goal is to become a **skilled AI Engineer** and contribute to impac
 
 ## ✨ Contact Me
 📧 **Email:** [farhamahmad77@gmail.com](mailto:farhamahmad77@gmail.com)  
-💼 **LinkedIn:** [linkedin.com/in/farham-ahmad](https://www.linkedin.com/in/farham-ahmad)  
-🌐 **Portfolio:** [Farham77.github.io](https://Farham77.github.io)
+💼 **LinkedIn:** [linkedin.com/in/farham-ahmad](https://www.linkedin.com/in/farham-ahmad-b3bb22354/)  
+🌐 **Portfolio:** [Farham77.github.io](https://github.com/Farham77)
 
 ---
 
