@@ -48,7 +48,7 @@ My long-term goal is to become a **skilled AI Engineer** and contribute to impac
 - [🌍 Gaming Website](https://farham77.github.io/Neutrino-web-app/)  
   A multi-page gaming hub built with HTML, CSS, and JavaScript.
   
-  - [🌍 Movies Search Website](https://farham77.github.io/Neutrino-web-app/)  
+  - [🌍 Movies Search Website](https://neutrino-three.vercel.app/)  
   A Movies search website to nourish my MERN Stack skills. (Made uisng react and tailwnind css)
 
 ---
