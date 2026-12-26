@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="434" viewBox="0 0 1180 434">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#7da2ff"/><stop offset="1" stop-color="#ff5468"/></linearGradient></defs>
+<rect x="1" y="1" width="1178" height="432" rx="18" fill="#121d4f" stroke="rgba(255,255,255,0.08)"/>
+<rect x="1" y="1" width="1178" height="46" rx="18" fill="#1b2a68" fill-opacity="0.6"/>
+<circle cx="26" cy="24" r="5.5" fill="#ff5468"/>
+<circle cx="46" cy="24" r="5.5" fill="#c3d3ff"/>
+<circle cx="66" cy="24" r="5.5" fill="#7da2ff"/>
+<text x="590.0" y="28" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#b4c0ea">skills.sh — ./count --projects</text>
+<text x="50" y="92" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#eef2ff">Python</text>
+<text x="550" y="92" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#b4c0ea">5 of 11 projects</text>
+<rect x="50" y="104" width="500" height="9" rx="4.5" fill="rgba(255,255,255,0.08)"/>
+<rect x="50" y="104" width="0" height="9" rx="4.5" fill="url(#g)"><animate attributeName="width" from="0" to="227.3" begin="0.2s" dur="1.4s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/></rect>
+<text x="50" y="144" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#eef2ff">LLM apps (Groq, Llama 3.3)</text>
+<text x="550" y="144" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#b4c0ea">4 of 11 projects</text>
+<rect x="50" y="156" width="500" height="9" rx="4.5" fill="rgba(255,255,255,0.08)"/>
+<rect x="50" y="156" width="0" height="9" rx="4.5" fill="url(#g)"><animate attributeName="width" from="0" to="181.8" begin="0.32s" dur="1.4s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/></rect>
+<text x="50" y="196" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#eef2ff">Streamlit / Gradio</text>
+<text x="550" y="196" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#b4c0ea">4 of 11 projects</text>
+<rect x="50" y="208" width="500" height="9" rx="4.5" fill="rgba(255,255,255,0.08)"/>
+<rect x="50" y="208" width="0" height="9" rx="4.5" fill="url(#g)"><animate attributeName="width" from="0" to="181.8" begin="0.44s" dur="1.4s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/></rect>
+<text x="50" y="248" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#eef2ff">Retrieval (RAG)</text>
+<text x="550" y="248" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#b4c0ea">2 of 11 projects</text>
+<rect x="50" y="260" width="500" height="9" rx="4.5" fill="rgba(255,255,255,0.08)"/>
+<rect x="50" y="260" width="0" height="9" rx="4.5" fill="url(#g)"><animate attributeName="width" from="0" to="90.9" begin="0.56s" dur="1.4s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/></rect>
+<text x="50" y="300" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#eef2ff">FastAPI</text>
+<text x="550" y="300" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#b4c0ea">1 of 11 projects</text>
+<rect x="50" y="312" width="500" height="9" rx="4.5" fill="rgba(255,255,255,0.08)"/>
+<rect x="50" y="312" width="0" height="9" rx="4.5" fill="url(#g)"><animate attributeName="width" from="0" to="45.5" begin="0.68s" dur="1.4s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/></rect>
+<text x="50" y="352" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#eef2ff">scikit-learn</text>
+<text x="550" y="352" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#b4c0ea">1 of 11 projects</text>
+<rect x="50" y="364" width="500" height="9" rx="4.5" fill="rgba(255,255,255,0.08)"/>
+<rect x="50" y="364" width="0" height="9" rx="4.5" fill="url(#g)"><animate attributeName="width" from="0" to="45.5" begin="0.8s" dur="1.4s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/></rect>
+<text x="620" y="92" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#eef2ff">JavaScript</text>
+<text x="1120" y="92" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#b4c0ea">7 of 11 projects</text>
+<rect x="620" y="104" width="500" height="9" rx="4.5" fill="rgba(255,255,255,0.08)"/>
+<rect x="620" y="104" width="0" height="9" rx="4.5" fill="url(#g)"><animate attributeName="width" from="0" to="318.2" begin="0.92s" dur="1.4s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/></rect>
+<text x="620" y="144" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#eef2ff">React</text>
+<text x="1120" y="144" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#b4c0ea">6 of 11 projects</text>
+<rect x="620" y="156" width="500" height="9" rx="4.5" fill="rgba(255,255,255,0.08)"/>
+<rect x="620" y="156" width="0" height="9" rx="4.5" fill="url(#g)"><animate attributeName="width" from="0" to="272.7" begin="1.04s" dur="1.4s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/></rect>
+<text x="620" y="196" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#eef2ff">Tailwind CSS</text>
+<text x="1120" y="196" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#b4c0ea">6 of 11 projects</text>
+<rect x="620" y="208" width="500" height="9" rx="4.5" fill="rgba(255,255,255,0.08)"/>
+<rect x="620" y="208" width="0" height="9" rx="4.5" fill="url(#g)"><animate attributeName="width" from="0" to="272.7" begin="1.16s" dur="1.4s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/></rect>
+<text x="620" y="248" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#eef2ff">Vite</text>
+<text x="1120" y="248" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#b4c0ea">6 of 11 projects</text>
+<rect x="620" y="260" width="500" height="9" rx="4.5" fill="rgba(255,255,255,0.08)"/>
+<rect x="620" y="260" width="0" height="9" rx="4.5" fill="url(#g)"><animate attributeName="width" from="0" to="272.7" begin="1.28s" dur="1.4s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/></rect>
+<text x="620" y="300" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#eef2ff">Supabase / PostgreSQL</text>
+<text x="1120" y="300" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#b4c0ea">1 of 11 projects</text>
+<rect x="620" y="312" width="500" height="9" rx="4.5" fill="rgba(255,255,255,0.08)"/>
+<rect x="620" y="312" width="0" height="9" rx="4.5" fill="url(#g)"><animate attributeName="width" from="0" to="45.5" begin="1.4s" dur="1.4s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/></rect>
+<text x="620" y="352" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#eef2ff">Appwrite</text>
+<text x="1120" y="352" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#b4c0ea">1 of 11 projects</text>
+<rect x="620" y="364" width="500" height="9" rx="4.5" fill="rgba(255,255,255,0.08)"/>
+<rect x="620" y="364" width="0" height="9" rx="4.5" fill="url(#g)"><animate attributeName="width" from="0" to="45.5" begin="1.52s" dur="1.4s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/></rect>
+</svg>
