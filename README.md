@@ -17,8 +17,9 @@
 
 <br/><br/>
 
+<a href="https://farhamahmad.vercel.app"><img src="https://img.shields.io/badge/Portfolio-farhamahmad.vercel.app-c91f33?style=for-the-badge&labelColor=0a1030&logo=vercel&logoColor=white" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/farham-ahmad/"><img src="https://img.shields.io/badge/LinkedIn-farham--ahmad-0A66C2?style=for-the-badge&labelColor=0a1030" alt="LinkedIn"></a>
-<a href="mailto:farhamahmad77@gmail.com"><img src="https://img.shields.io/badge/Email-farhamahmad77-c91f33?style=for-the-badge&labelColor=0a1030&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="mailto:farhamahmad77@gmail.com"><img src="https://img.shields.io/badge/Email-farhamahmad77-4560cf?style=for-the-badge&labelColor=0a1030&logo=gmail&logoColor=white" alt="Email"></a>
 <a href="https://devineers.vercel.app"><img src="https://img.shields.io/badge/Co--founder-Devineers-4560cf?style=for-the-badge&labelColor=0a1030&logo=vercel&logoColor=white" alt="Devineers"></a>
 <img src="https://komarev.com/ghpvc/?username=Farham77&label=Profile%20views&color=1b2f8f&style=for-the-badge" alt="Profile views">
 

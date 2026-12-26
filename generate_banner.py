@@ -32,7 +32,7 @@ PROFILE = {
     "links": [
         ("github", "Farham77"),
         ("linkedin", "in/farham-ahmad"),
-        ("globe", "devineers.vercel.app"),
+        ("globe", "farhamahmad.vercel.app"),
     ],
 }
 
