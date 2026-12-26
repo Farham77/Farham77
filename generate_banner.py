@@ -12,16 +12,17 @@ PROFILE = {
     "name": "Farham Ahmad",
     "handle": "farham-ahmad",
     "roles": [
-        "Data Science Student",
-        "AI / RAG App Builder",
+        "AI Engineer",
         "Full Stack Developer",
+        "RAG Systems Builder",
+        "Co-founder, EDU Pulse & Devineers",
         "Less Magic. More Logic.",
     ],
     "rows": [
         ("Location ", "Lahore, Pakistan"),
         ("Education", "BS Data Science, PUCIT, class of 2028"),
-        ("Focus    ", "AI/ML · RAG · Full-stack systems"),
-        ("Team     ", "Devineers"),
+        ("Focus    ", "Full-stack AI apps · RAG · Model training"),
+        ("Co-founder", "EDU Pulse · Devineers"),
         ("Email    ", "farhamahmad77@gmail.com"),
     ],
     "stack": [

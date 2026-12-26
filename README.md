@@ -12,14 +12,14 @@
 <picture>
   <source media="(prefers-color-scheme: dark)"  srcset="./banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./banner-light.svg">
-  <img alt="Farham Ahmad, data science student and AI / full-stack developer" src="./banner-dark.svg" width="100%">
+  <img alt="Farham Ahmad, AI engineer and full-stack developer" src="./banner-dark.svg" width="100%">
 </picture>
 
 <br/><br/>
 
 <a href="https://www.linkedin.com/in/farham-ahmad/"><img src="https://img.shields.io/badge/LinkedIn-farham--ahmad-0A66C2?style=for-the-badge&labelColor=0a1030" alt="LinkedIn"></a>
 <a href="mailto:farhamahmad77@gmail.com"><img src="https://img.shields.io/badge/Email-farhamahmad77-c91f33?style=for-the-badge&labelColor=0a1030&logo=gmail&logoColor=white" alt="Email"></a>
-<a href="https://devineers.vercel.app"><img src="https://img.shields.io/badge/Team-Devineers-4560cf?style=for-the-badge&labelColor=0a1030&logo=vercel&logoColor=white" alt="Devineers"></a>
+<a href="https://devineers.vercel.app"><img src="https://img.shields.io/badge/Co--founder-Devineers-4560cf?style=for-the-badge&labelColor=0a1030&logo=vercel&logoColor=white" alt="Devineers"></a>
 <img src="https://komarev.com/ghpvc/?username=Farham77&label=Profile%20views&color=1b2f8f&style=for-the-badge" alt="Profile views">
 
 </div>
@@ -28,17 +28,17 @@
 
 ### 👋 About
 
-I'm **Farham Ahmad**, a **BS Data Science** student at **PUCIT, Lahore**. I build AI tools that answer
-from real documents, and full-stack systems that people do real work in. My goal is to become an AI
-engineer whose systems people can check.
+I'm **Farham Ahmad**, an **AI engineer and full-stack developer** in my fifth semester of
+**BS Data Science** at **PUCIT, Lahore**. I build full-stack apps with AI at the core, from RAG systems
+to models trained from scratch.
 
 > *"Less magic. More logic."*
 
 | | |
 |---|---|
-| 🎓 **Education** | BS Data Science, PUCIT (University of the Punjab), class of 2028 |
-| 🏫 **Main work** | **EDU Pulse**, a management system running a multi-campus school |
-| 👥 **Team** | [Devineers](https://devineers.vercel.app), custom websites and management systems |
+| 🎓 **Education** | BS Data Science, PUCIT (University of the Punjab), fifth semester, class of 2028 |
+| 🚀 **Co-founder** | **EDU Pulse**, a school management SaaS already running a multi-campus school |
+| 🤝 **Co-founder** | [Devineers](https://devineers.vercel.app), a freelance software company building custom websites and systems |
 | 🧠 **AI apps** | RAG and LLM apps: LangChain · Pinecone · Groq · Llama 3.3 |
 | 🧩 **Full-stack** | React · Tailwind CSS · FastAPI · Supabase / PostgreSQL · MongoDB |
 | 📊 **Data** | Python · pandas · scikit-learn · Streamlit · Plotly |
@@ -48,7 +48,7 @@ engineer whose systems people can check.
 
 | Project | What it does | Built with |
 |---|---|---|
-| 🏫 **EDU Pulse** · private | Runs a multi-campus school: admissions, attendance, exams, fee vouchers, staff and payroll | React · Supabase · PostgreSQL |
+| 🏫 **EDU Pulse** · private | School management SaaS I co-founded: admissions, attendance, exams, fee vouchers, staff and payroll | React · Supabase · PostgreSQL |
 | 📑 **[PolicyHubAI](https://github.com/Farham77/PolicyHubAI)** | RAG assistant that answers staff questions from HR, IT, finance and admin policies | FastAPI · LangChain · Pinecone · React |
 | 🩺 **[MedIntelAI](https://github.com/Farham77/MedIntelAI)** | Ask questions about medical PDFs, with TF-IDF retrieval written by hand | Python · Gradio · Groq |
 | 🧭 **[Path Nexus](https://github.com/Farham77/Path_Nexus)** · [live](https://path-nexus.vercel.app) | Watch BFS, DFS, Dijkstra and A* search a grid, one step at a time | React · Tailwind CSS |
@@ -56,7 +56,7 @@ engineer whose systems people can check.
 | 🥗 **[HealthEduAI](https://github.com/Farham77/HealthEduAI)** | Health education chatbot for nutrition, fitness and mental wellness | Gradio · Llama 3.3 |
 | 📈 **[Bitcoin price model](https://github.com/Farham77/Bitcoin_Prediction_ML_model)** | Regression model that estimates the closing price, with charts to explore the data | scikit-learn · Streamlit |
 | 👕 **ExThrifts** · private | Store for one-of-a-kind pre-loved clothes, with cash on delivery | React · Tailwind CSS |
-| 🌐 **Devineers** · [live](https://devineers.vercel.app) | Website of my software team | React · Framer Motion |
+| 🌐 **Devineers** · [live](https://devineers.vercel.app) | Website of the freelance software company I co-founded | React · Framer Motion |
 | 🎬 **[Neutrino Movies](https://github.com/Farham77/Movies_React_app)** | Movie search on TMDB with a trending list built from searches | React · Appwrite |
 | 🎮 **[Neutrino Games](https://github.com/Farham77/Neutrino-web-app)** · [live](https://farham77.github.io/Neutrino-web-app/) | Games and entertainment hub, my first website | HTML · CSS · JavaScript |
 
